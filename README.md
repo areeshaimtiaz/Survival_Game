@@ -7,3 +7,14 @@ You start with 100 health and 100 hunger. Each turn, you choose between two rand
 1. Run the game:
    ```bash
    python game.py
+   ```
+2. Choose between two random locations each turn.
+3. Your choices affect health and hunger — when either hits 0, the game ends.
+
+## 🧩 Features
+- Randomized locations each turn  
+- Dynamic health and hunger tracking  
+- Game-over condition  
+
+## 📺 Tutorial
+Inspired by [YouTube tutorial](https://www.youtube.com/watch?v=8LjRRx-0_ZU).

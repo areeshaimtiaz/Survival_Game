@@ -17,4 +17,4 @@ You start with 100 health and 100 hunger. Each turn, you choose between two rand
 - Game-over condition  
 
 ## 📺 Tutorial
-Inspired by [YouTube tutorial](https://www.youtube.com/watch?v=8LjRRx-0_ZU).
+Inspired by this [YouTube tutorial](https://www.youtube.com/watch?v=8LjRRx-0_ZU).
